@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Netflix AutoSkip</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Netflix AutoSkip</h1>
+    <p class="sub">Private, local-only Firefox extension.</p>
+
+    <label class="row">
+      <span>Auto skip intro</span>
+      <input id="autoSkipIntro" type="checkbox">
+    </label>
+
+    <label class="row">
+      <span>Auto skip recap</span>
+      <input id="autoSkipRecap" type="checkbox">
+    </label>
+
+    <label class="row">
+      <span>Auto continue watching</span>
+      <input id="autoContinueWatching" type="checkbox">
+    </label>
+
+    <p class="note">No remote code. No analytics. Only runs on netflix.com.</p>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
